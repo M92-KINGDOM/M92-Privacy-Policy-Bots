@@ -79,7 +79,7 @@ You have the right to:
 - **Opt out** of message-content processing by not using prefix commands and by asking server administrators to disable reaction-chat for specific channels.
 - **Object** to data processing.
 
-To exercise these rights, contact us at: **[your-email@example.com]** or open a request in our support server: **[your-support-server-invite]**.
+To exercise these rights, contact us open a request in our support server: **https://discord.gg/m92**.
 
 Server administrators can disable reaction-chat, dividers, and other features per channel or per server at any time via the Bot's configuration commands.
 
@@ -108,7 +108,6 @@ We may update this Privacy Policy from time to time. We will post the updated po
 For privacy questions or requests, contact:
 
 - **Support server:** https://discord.gg/m92
-
 ---
 
 ## 11. Compliance
